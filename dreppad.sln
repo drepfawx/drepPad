@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35919.96 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "dreppad", "dreppad\dreppad.csproj", "{55F385B9-0A92-4AFD-91EA-66C40C47FF56}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{55F385B9-0A92-4AFD-91EA-66C40C47FF56}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{55F385B9-0A92-4AFD-91EA-66C40C47FF56}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{55F385B9-0A92-4AFD-91EA-66C40C47FF56}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{55F385B9-0A92-4AFD-91EA-66C40C47FF56}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F32C08CF-C1F4-469A-8038-3CB5BCAFB401}
+	EndGlobalSection
+EndGlobal
